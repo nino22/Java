@@ -20,11 +20,6 @@
 			<attribute name="module" value="true"/>
 		</attributes>
 	</classpathentry>
-	<classpathentry combineaccessrules="false" kind="src" path="/learn_JDBC_And_SQL">
-		<attributes>
-			<attribute name="module" value="true"/>
-		</attributes>
-	</classpathentry>
 	<classpathentry combineaccessrules="false" kind="src" path="/projetos">
 		<attributes>
 			<attribute name="module" value="true"/>
@@ -65,5 +60,6 @@
 			<attribute name="module" value="true"/>
 		</attributes>
 	</classpathentry>
+	<classpathentry kind="src" path="section_17_Exercícios_Fixação/exercício_Fixação_1/application"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
