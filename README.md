@@ -119,4 +119,4 @@ Cada exercício, implementação e projeto contribuiu para aprimorar meu racioc�
 
 Continuo estudando, praticando e aprimorando meus conhecimentos em Java, buscando desenvolver aplicações cada vez mais organizadas, eficientes e estruturadas.
 
-**Este é um registro da minha evolução como programador e uma demonstração prática do conhecimento que venho construindo ao longo dos estudos.**
+**Este é um registro da minha evolução como programador e uma demonstração prática do conhecimento que venho construindo ao longo dos estudos.**# Java
